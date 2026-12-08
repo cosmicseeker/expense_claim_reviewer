@@ -1,0 +1,8 @@
+# Claude Agent SDK (ships with the Claude Code CLI binary it drives)
+claude-agent-sdk>=0.2.140
+# The external stdio MCP server (claims_inbox_mcp.py). 1.x and 2.x both work.
+mcp>=1.23.0,<3
+# Loads ANTHROPIC_API_KEY from .env (the SDK does not read .env itself)
+python-dotenv>=1.0.0
+# Optional web UI (ui.py)
+streamlit>=1.50.0
